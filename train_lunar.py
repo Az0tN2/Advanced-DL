@@ -1,6 +1,5 @@
-"""LunarLander PPO architecture and learning-rate experiment.
-Run: python train_lunar.py. Outputs are saved incrementally in lunar_results.
-"""
+"""Run: python train_lunar.py. Outputs are saved incrementally in lunar_results."""
+
 from pathlib import Path
 import time
 import gymnasium as gym
